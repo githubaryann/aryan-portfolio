@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Sagar Singh — Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-text" style="font-family:var(--font-mono);font-size:1rem;letter-spacing:0.05em;">Hey there 👋</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link" data-text="About">About</a></li>
+      <li><a href="#skills" class="nav-link" data-text="Skills">Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-text="Projects">Projects</a></li>
+      <li><a href="#experience" class="nav-link" data-text="Experience">Experience</a></li>
+      <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">Available for work</span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-line"></span>
+        <span>CS ENGINEER · FULL-STACK DEV · AI ENTHUSIAST</span>
+        <span class="tag-line"></span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line" data-text="ARYAN">ARYAN</span>
+        <span class="name-line accent" data-text="SAGAR">SAGAR</span>
+        <span class="name-line" data-text="SINGH">SINGH</span>
+      </h1>
+      <p class="hero-sub">
+        Building digital experiences at the intersection of <em>design</em>, <em>code</em>, and <em>intelligence</em>.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">
+          <span>View Work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Internships</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="6">0</span>
+          <span class="stat-label">Months Freelancing</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="5">0</span>
+          <span class="stat-label">Major Projects</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-system">
+        <div class="orbit orbit-1">
+          <div class="orbit-dot" style="--delay:0s">
+            <span class="tech-badge">Python</span>
+          </div>
+        </div>
+        <div class="orbit orbit-2">
+          <div class="orbit-dot" style="--delay:-3s">
+            <span class="tech-badge">Django</span>
+          </div>
+        </div>
+        <div class="orbit orbit-3">
+          <div class="orbit-dot" style="--delay:-6s">
+            <span class="tech-badge">ML/AI</span>
+          </div>
+        </div>
+        <div class="center-core">
+          <div class="core-ring"></div>
+          <div class="core-ring r2"></div>
+          <span class="core-text">DEV</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            I'm a Computer Science Engineering graduate from <strong>St. Thomas Institute for Science and Technology</strong>, Trivandrum — passionate about crafting full-stack solutions that solve real-world problems.
+          </p>
+          <p>
+            My journey spans from freelance web development to building IoT-based safety systems and AI-powered smart city platforms. I thrive at the intersection of backend logic, intuitive design, and machine intelligence.
+          </p>
+          <p>
+            When I'm not coding, I'm exploring new frameworks, attending hackathons, or diving deep into AI and ML domains to stay ahead of the curve.
+          </p>
+          <div class="about-links">
+            <a href="https://linkedin.com/in/aryan-sagarsingh-277503252" target="_blank" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/githubaryann" target="_blank" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="card-header">
+            <span class="card-dot red"></span>
+            <span class="card-dot yellow"></span>
+            <span class="card-dot green"></span>
+            <span class="card-filename">profile.json</span>
+          </div>
+          <pre class="card-code"><code><span class="c-brace">{</span>
+  <span class="c-key">"name"</span>: <span class="c-str">"Aryan Sagar Singh"</span>,
+  <span class="c-key">"role"</span>: <span class="c-str">"Full-Stack Developer"</span>,
+  <span class="c-key">"location"</span>: <span class="c-str">"New Delhi / Trivandrum"</span>,
+  <span class="c-key">"degree"</span>: <span class="c-str">"B.Tech CSE, 2025"</span>,
+  <span class="c-key">"focus"</span>: <span class="c-arr">[</span>
+    <span class="c-str">"Web Development"</span>,
+    <span class="c-str">"Machine Learning"</span>,
+    <span class="c-str">"IoT Systems"</span>,
+    <span class="c-str">"AI Applications"</span>
+  <span class="c-arr">]</span>,
+  <span class="c-key">"available"</span>: <span class="c-bool">true</span>
+<span class="c-brace">}</span></code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">02</span>
+        <h2 class="section-title">Skills & Tech</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category" data-aos="fade-up">
+          <div class="skill-cat-header">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag level-high">Python</span>
+            <span class="skill-tag level-high">Java</span>
+            <span class="skill-tag level-mid">C++</span>
+            <span class="skill-tag level-mid">JavaScript</span>
+            <span class="skill-tag level-mid">SQL</span>
+            <span class="skill-tag level-low">HTML/CSS</span>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" style="--delay:0.1s">
+          <div class="skill-cat-header">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3>Frameworks</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag level-high">Django</span>
+            <span class="skill-tag level-mid">Flutter</span>
+            <span class="skill-tag level-mid">Bootstrap</span>
+            <span class="skill-tag level-low">React</span>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" style="--delay:0.2s">
+          <div class="skill-cat-header">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            </div>
+            <h3>AI / ML</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag level-high">scikit-learn</span>
+            <span class="skill-tag level-mid">OpenCV</span>
+            <span class="skill-tag level-mid">MediaPipe</span>
+            <span class="skill-tag level-low">TensorFlow</span>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" style="--delay:0.3s">
+          <div class="skill-cat-header">
+            <div class="skill-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15v1.92z"/></svg>
+            </div>
+            <h3>Tools & Platforms</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag level-high">Git</span>
+            <span class="skill-tag level-high">GitHub</span>
+            <span class="skill-tag level-mid">IntelliJ IDEA</span>
+            <span class="skill-tag level-mid">VS Code</span>
+            <span class="skill-tag level-mid">Eclipse</span>
+            <span class="skill-tag level-low">Arduino</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Smart City - Featured -->
+        <div class="project-card featured">
+          <div class="project-badge">Featured Project</div>
+          <div class="project-content">
+            <div class="project-tech-row">
+              <span class="tech-pill">Django</span>
+              <span class="tech-pill">scikit-learn</span>
+              <span class="tech-pill">Chart.js</span>
+              <span class="tech-pill">Gmail SMTP</span>
+              <span class="tech-pill">Python</span>
+            </div>
+            <h3 class="project-title">Smart City Monitoring & Prediction</h3>
+            <p class="project-desc">
+              A full-stack web application for real-time urban monitoring and ML-based prediction. Simulates IoT sensor data for traffic density, air quality, and energy consumption across city zones — with live Chart.js dashboards, anomaly detection, and automated Gmail SMTP email alerts when thresholds are breached.
+            </p>
+            <ul class="project-features">
+              <li>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7l3.5 3.5L12 3" stroke="#00ff9d" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Real-time sensor simulation with configurable zone parameters
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7l3.5 3.5L12 3" stroke="#00ff9d" stroke-width="1.5" stroke-linecap="round"/></svg>
+                ML anomaly prediction using scikit-learn models
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7l3.5 3.5L12 3" stroke="#00ff9d" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Automated email alerts via Gmail SMTP integration
+              </li>
+              <li>
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7l3.5 3.5L12 3" stroke="#00ff9d" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Interactive Chart.js visualizations with live data updates
+              </li>
+            </ul>
+            <div class="project-footer">
+              <a href="https://github.com/githubaryann" target="_blank" class="proj-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                View Code
+              </a>
+            </div>
+          </div>
+          <div class="project-visual smart-city-visual">
+            <div class="city-grid">
+              <div class="city-bar" style="--h:60%;--c:#00ff9d;--delay:0s"></div>
+              <div class="city-bar" style="--h:80%;--c:#0af;--delay:0.1s"></div>
+              <div class="city-bar" style="--h:45%;--c:#f80;--delay:0.2s"></div>
+              <div class="city-bar" style="--h:90%;--c:#00ff9d;--delay:0.3s"></div>
+              <div class="city-bar" style="--h:55%;--c:#0af;--delay:0.4s"></div>
+              <div class="city-bar" style="--h:70%;--c:#f80;--delay:0.5s"></div>
+              <div class="city-bar" style="--h:35%;--c:#00ff9d;--delay:0.6s"></div>
+              <div class="city-bar" style="--h:85%;--c:#0af;--delay:0.7s"></div>
+            </div>
+            <div class="city-labels">
+              <span>Traffic</span>
+              <span>Air Q.</span>
+              <span>Energy</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hand Gesture -->
+        <div class="project-card">
+          <div class="project-content">
+            <div class="project-tech-row">
+              <span class="tech-pill">OpenCV</span>
+              <span class="tech-pill">MediaPipe</span>
+              <span class="tech-pill">PyAutoGUI</span>
+            </div>
+            <h3 class="project-title">Vision-Based Hand Gesture Recognition</h3>
+            <p class="project-desc">
+              Real-time computer vision system that detects and classifies hand gestures using MediaPipe and OpenCV, enabling touchless PC control via PyAutoGUI automation.
+            </p>
+            <div class="project-footer">
+              <a href="https://github.com/githubaryann" target="_blank" class="proj-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                View Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Phone Detection -->
+        <div class="project-card">
+          <div class="project-content">
+            <div class="project-tech-row">
+              <span class="tech-pill">IoT</span>
+              <span class="tech-pill">Embedded C</span>
+              <span class="tech-pill">Arduino</span>
+            </div>
+            <h3 class="project-title">Mobile Phone & Alcohol Detection with Engine Locking</h3>
+            <p class="project-desc">
+              Embedded IoT system for road safety — detects mobile phone usage and alcohol levels in vehicles, triggering automatic engine locking to prevent accidents.
+            </p>
+            <div class="project-footer">
+              <a href="https://github.com/githubaryann" target="_blank" class="proj-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                View Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Freelance Web -->
+        <div class="project-card">
+          <div class="project-content">
+            <div class="project-tech-row">
+              <span class="tech-pill">HTML/CSS</span>
+              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill">Bootstrap</span>
+            </div>
+            <h3 class="project-title">Freelance Web Development Projects</h3>
+            <p class="project-desc">
+              6 months of client-facing freelance work building responsive, user-focused websites. Designed and deployed complete solutions tailored to client business needs.
+            </p>
+            <div class="project-footer">
+              <a href="https://github.com/githubaryann" target="_blank" class="proj-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                Portfolio
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">04</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-connector"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Development Intern</h3>
+                <p class="timeline-company">JKLM Technologies Pvt Ltd. — New Delhi</p>
+              </div>
+              <span class="timeline-date">Jun 2025 – Oct 2025</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Developing and testing software applications under senior developer mentorship</li>
+              <li>Participating in code reviews and debugging sessions</li>
+              <li>Contributing to feature design and implementation</li>
+              <li>Delivering solutions within project timelines through team collaboration</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-connector"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Development Intern</h3>
+                <p class="timeline-company">Prime — New Delhi</p>
+              </div>
+              <span class="timeline-date">Oct – Nov 2024</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Assisted in building client-facing software solutions</li>
+              <li>Documented project workflows and user flows</li>
+              <li>Collaborated with data scientists on ML model development</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Work Student Intern</h3>
+                <p class="timeline-company">Coincent — Kochi, Kerala</p>
+              </div>
+              <span class="timeline-date">Sep – Nov 2022</span>
+            </div>
+            <ul class="timeline-list">
+              <li>Worked on various software development projects</li>
+              <li>Analyzed datasets using Python tools and libraries</li>
+              <li>Assisted in developing machine learning models</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Education -->
+      <div class="education-block">
+        <h3 class="edu-heading">Education</h3>
+        <div class="edu-cards">
+          <div class="edu-card">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-info">
+              <h4>B.Tech in Computer Science & Engineering</h4>
+              <p>St. Thomas Institute for Science and Technology, Trivandrum</p>
+              <span>Nov 2021 – Jun 2025 · KTU</span>
+            </div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">📚</div>
+            <div class="edu-info">
+              <h4>12th — CBSE (76%)</h4>
+              <p>Salwan Public School, Delhi</p>
+              <span>Sep 2021 · PCM + Bio-Tech</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">05</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-text">
+          <p class="contact-lead">
+            I'm currently open to full-time roles, internships, and exciting project collaborations. Let's build something remarkable together.
+          </p>
+          <div class="contact-details">
+            <a href="mailto:workwitharyan29@gmail.com" class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <span>workwitharyan29@gmail.com</span>
+            </a>
+            <a href="tel:09312350096" class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15v1.92z"/></svg>
+              </div>
+              <span>+91 93123 50096</span>
+            </a>
+            <a href="https://linkedin.com/in/aryan-sagarsingh-277503252" target="_blank" class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <span>LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Tell me about your project..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left"></div>
+        <p class="footer-copy">© 2025 Aryan Sagar Singh. Crafted with code & curiosity.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/githubaryann" target="_blank" class="footer-social">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/aryan-sagarsingh-277503252" target="_blank" class="footer-social">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
